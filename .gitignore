@@ -1,0 +1,12 @@
+# 忽略所有 png 图片
+*.png
+
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略 Mac 系统文件
+.DS_Store
+
+# 忽略 Jupyter 临时文件
+.ipynb_checkpoints/

@@ -1,0 +1,33 @@
+#!/bin/bash
+# 一键清理 Cursor 缓存 & 扩展目录
+
+# Cursor 配置目录（macOS）
+CURSOR_DIR="$HOME/Library/Application Support/Cursor"
+EXT_DIR="$HOME/.cursor/extensions"
+CACHE_DIR="$HOME/Library/Caches/Cursor"
+
+echo "🧹 开始清理 Cursor 缓存和扩展..."
+
+# 删除扩展
+if [ -d "$EXT_DIR" ]; then
+    rm -rf "$EXT_DIR"
+    echo "✅ 已清理扩展目录: $EXT_DIR"
+else
+    echo "ℹ️ 未找到扩展目录: $EXT_DIR"
+fi
+
+# 删除缓存
+if [ -d "$CACHE_DIR" ]; then
+    rm -rf "$CACHE_DIR"
+    echo "✅ 已清理缓存目录: $CACHE_DIR"
+else
+    echo "ℹ️ 未找到缓存目录: $CACHE_DIR"
+fi
+
+# 可选：清理 workspaceStorage（临时项目数据）
+if [ -d "$CURSOR_DIR/User/workspaceStorage" ]; then
+    rm -rf "$CURSOR_DIR/User/workspaceStorage"
+    echo "✅ 已清理工作区缓存: $CURSOR_DIR/User/workspaceStorage"
+fi
+
+echo "🎉 清理完成，请重新启动 Cursor"
