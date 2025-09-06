@@ -1,0 +1,12 @@
+parameter,value,uncertainty
+thickness_um,10.284238283760034,0.05473308874318715
+cauchy_A,2.55,0.24431279924348975
+cauchy_B,0.008,0.0
+cauchy_C,0.0001,0.0
+baseline_c0,0.08128840463593673,
+baseline_c1,0.0,
+amplitude_c0,-0.4999999999999999,
+amplitude_c1,0.0,
+r_squared,-2.898880081089905,
+residual_rms,0.030491645504872794,
+iterations,159.0,
